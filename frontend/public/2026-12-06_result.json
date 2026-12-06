@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-06",
+  "wordle": {
+    "date": "2026-12-06",
+    "answer": "RALLY",
+    "totalTurns": 5,
+    "solved": true,
+    "initialPoolSize": 3500,
+    "algorithmName": "Information Entropy",
+    "steps": [
+      {
+        "turn": 1,
+        "guess": "SALET",
+        "result": [
+          {
+            "letter": "S",
+            "status": "absent"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "E",
+            "status": "absent"
+          },
+          {
+            "letter": "T",
+            "status": "absent"
+          }
+        ],
+        "entropyBits": 5.89,
+        "remainingWords": 17,
+        "eliminatedPercentage": 99.5,
+        "topCandidates": [
+          {
+            "word": "DALLY",
+            "entropy": 2.75
+          },
+          {
+            "word": "RALLY",
+            "entropy": 2.75
+          },
+          {
+            "word": "WALLY",
+            "entropy": 2.7
+          },
+          {
+            "word": "BALLY",
+            "entropy": 2.54
+          },
+          {
+            "word": "PALLY",
+            "entropy": 2.54
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "guess": "DALLY",
+        "result": [
+          {
+            "letter": "D",
+            "status": "absent"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "Y",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 2.75,
+        "remainingWords": 4,
+        "eliminatedPercentage": 76.5,
+        "topCandidates": [
+          {
+            "word": "BALLY",
+            "entropy": 0.81
+          },
+          {
+            "word": "PALLY",
+            "entropy": 0.81
+          },
+          {
+            "word": "RALLY",
+            "entropy": 0.81
+          },
+          {
+            "word": "WALLY",
+            "entropy": 0.81
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "guess": "BALLY",
+        "result": [
+          {
+            "letter": "B",
+            "status": "absent"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "Y",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 0.81,
+        "remainingWords": 3,
+        "eliminatedPercentage": 25.0,
+        "topCandidates": [
+          {
+            "word": "PALLY",
+            "entropy": 0.92
+          },
+          {
+            "word": "RALLY",
+            "entropy": 0.92
+          },
+          {
+            "word": "WALLY",
+            "entropy": 0.92
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "guess": "PALLY",
+        "result": [
+          {
+            "letter": "P",
+            "status": "absent"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "Y",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 0.92,
+        "remainingWords": 2,
+        "eliminatedPercentage": 33.3,
+        "topCandidates": [
+          {
+            "word": "RALLY",
+            "entropy": 1.0
+          },
+          {
+            "word": "WALLY",
+            "entropy": 1.0
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "guess": "RALLY",
+        "result": [
+          {
+            "letter": "R",
+            "status": "correct"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "Y",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 1.0,
+        "remainingWords": 1,
+        "eliminatedPercentage": 50.0,
+        "topCandidates": [
+          {
+            "word": "RALLY",
+            "entropy": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-10",
+  "wordle": {
+    "date": "2026-12-10",
+    "answer": "SAPPY",
+    "totalTurns": 6,
+    "solved": true,
+    "initialPoolSize": 3500,
+    "algorithmName": "Information Entropy",
+    "steps": [
+      {
+        "turn": 1,
+        "guess": "SALET",
+        "result": [
+          {
+            "letter": "S",
+            "status": "correct"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "absent"
+          },
+          {
+            "letter": "E",
+            "status": "absent"
+          },
+          {
+            "letter": "T",
+            "status": "absent"
+          }
+        ],
+        "entropyBits": 5.89,
+        "remainingWords": 20,
+        "eliminatedPercentage": 99.4,
+        "topCandidates": [
+          {
+            "word": "SAVIN",
+            "entropy": 2.63
+          },
+          {
+            "word": "SANSA",
+            "entropy": 2.56
+          },
+          {
+            "word": "SARAN",
+            "entropy": 2.56
+          },
+          {
+            "word": "SARIN",
+            "entropy": 2.56
+          },
+          {
+            "word": "SAUNA",
+            "entropy": 2.42
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "guess": "SANSA",
+        "result": [
+          {
+            "letter": "S",
+            "status": "correct"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "N",
+            "status": "absent"
+          },
+          {
+            "letter": "S",
+            "status": "absent"
+          },
+          {
+            "letter": "A",
+            "status": "absent"
+          }
+        ],
+        "entropyBits": 2.56,
+        "remainingWords": 10,
+        "eliminatedPercentage": 50.0,
+        "topCandidates": [
+          {
+            "word": "SAVOY",
+            "entropy": 2.32
+          },
+          {
+            "word": "SAVVY",
+            "entropy": 2.32
+          },
+          {
+            "word": "SAUCY",
+            "entropy": 1.96
+          },
+          {
+            "word": "SADHU",
+            "entropy": 1.77
+          },
+          {
+            "word": "SAYID",
+            "entropy": 1.77
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "guess": "SAVOY",
+        "result": [
+          {
+            "letter": "S",
+            "status": "correct"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "V",
+            "status": "absent"
+          },
+          {
+            "letter": "O",
+            "status": "absent"
+          },
+          {
+            "letter": "Y",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 2.32,
+        "remainingWords": 4,
+        "eliminatedPercentage": 60.0,
+        "topCandidates": [
+          {
+            "word": "SAGGY",
+            "entropy": 0.81
+          },
+          {
+            "word": "SAMMY",
+            "entropy": 0.81
+          },
+          {
+            "word": "SAPPY",
+            "entropy": 0.81
+          },
+          {
+            "word": "SAUCY",
+            "entropy": 0.81
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "guess": "SAGGY",
+        "result": [
+          {
+            "letter": "S",
+            "status": "correct"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "G",
+            "status": "absent"
+          },
+          {
+            "letter": "G",
+            "status": "absent"
+          },
+          {
+            "letter": "Y",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 0.81,
+        "remainingWords": 3,
+        "eliminatedPercentage": 25.0,
+        "topCandidates": [
+          {
+            "word": "SAMMY",
+            "entropy": 0.92
+          },
+          {
+            "word": "SAPPY",
+            "entropy": 0.92
+          },
+          {
+            "word": "SAUCY",
+            "entropy": 0.92
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "guess": "SAMMY",
+        "result": [
+          {
+            "letter": "S",
+            "status": "correct"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "M",
+            "status": "absent"
+          },
+          {
+            "letter": "M",
+            "status": "absent"
+          },
+          {
+            "letter": "Y",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 0.92,
+        "remainingWords": 2,
+        "eliminatedPercentage": 33.3,
+        "topCandidates": [
+          {
+            "word": "SAPPY",
+            "entropy": 1.0
+          },
+          {
+            "word": "SAUCY",
+            "entropy": 1.0
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "guess": "SAPPY",
+        "result": [
+          {
+            "letter": "S",
+            "status": "correct"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "P",
+            "status": "correct"
+          },
+          {
+            "letter": "P",
+            "status": "correct"
+          },
+          {
+            "letter": "Y",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 1.0,
+        "remainingWords": 1,
+        "eliminatedPercentage": 50.0,
+        "topCandidates": [
+          {
+            "word": "SAPPY",
+            "entropy": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

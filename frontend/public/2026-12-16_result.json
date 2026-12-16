@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-16",
+  "wordle": {
+    "date": "2026-12-16",
+    "answer": "LAYUP",
+    "totalTurns": 2,
+    "solved": false,
+    "initialPoolSize": 3500,
+    "algorithmName": "Information Entropy",
+    "steps": [
+      {
+        "turn": 1,
+        "guess": "SALET",
+        "result": [
+          {
+            "letter": "S",
+            "status": "absent"
+          },
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "present"
+          },
+          {
+            "letter": "E",
+            "status": "absent"
+          },
+          {
+            "letter": "T",
+            "status": "absent"
+          }
+        ],
+        "entropyBits": 5.89,
+        "remainingWords": 27,
+        "eliminatedPercentage": 99.2,
+        "topCandidates": [
+          {
+            "word": "LABIA",
+            "entropy": 3.53
+          },
+          {
+            "word": "LAMIA",
+            "entropy": 3.27
+          },
+          {
+            "word": "LAYIN",
+            "entropy": 3.25
+          },
+          {
+            "word": "BANAL",
+            "entropy": 3.2
+          },
+          {
+            "word": "LARVA",
+            "entropy": 3.17
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "guess": "BRINY",
+        "result": [
+          {
+            "letter": "B",
+            "status": "absent"
+          },
+          {
+            "letter": "R",
+            "status": "absent"
+          },
+          {
+            "letter": "I",
+            "status": "absent"
+          },
+          {
+            "letter": "N",
+            "status": "absent"
+          },
+          {
+            "letter": "Y",
+            "status": "present"
+          }
+        ],
+        "entropyBits": 3.66,
+        "remainingWords": 0,
+        "eliminatedPercentage": 100.0,
+        "topCandidates": []
+      }
+    ]
+  }
+}

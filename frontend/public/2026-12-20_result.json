@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-20",
+  "wordle": {
+    "date": "2026-12-20",
+    "answer": "NEXUS",
+    "totalTurns": 4,
+    "solved": true,
+    "initialPoolSize": 3500,
+    "algorithmName": "Information Entropy",
+    "steps": [
+      {
+        "turn": 1,
+        "guess": "SALET",
+        "result": [
+          {
+            "letter": "S",
+            "status": "present"
+          },
+          {
+            "letter": "A",
+            "status": "absent"
+          },
+          {
+            "letter": "L",
+            "status": "absent"
+          },
+          {
+            "letter": "E",
+            "status": "present"
+          },
+          {
+            "letter": "T",
+            "status": "absent"
+          }
+        ],
+        "entropyBits": 5.89,
+        "remainingWords": 76,
+        "eliminatedPercentage": 97.8,
+        "topCandidates": [
+          {
+            "word": "REUSE",
+            "entropy": 4.57
+          },
+          {
+            "word": "NURSE",
+            "entropy": 4.39
+          },
+          {
+            "word": "PEERS",
+            "entropy": 4.34
+          },
+          {
+            "word": "PURSE",
+            "entropy": 4.34
+          },
+          {
+            "word": "ROUSE",
+            "entropy": 4.32
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "guess": "PRONE",
+        "result": [
+          {
+            "letter": "P",
+            "status": "absent"
+          },
+          {
+            "letter": "R",
+            "status": "absent"
+          },
+          {
+            "letter": "O",
+            "status": "absent"
+          },
+          {
+            "letter": "N",
+            "status": "present"
+          },
+          {
+            "letter": "E",
+            "status": "present"
+          }
+        ],
+        "entropyBits": 4.43,
+        "remainingWords": 4,
+        "eliminatedPercentage": 94.7,
+        "topCandidates": [
+          {
+            "word": "GENUS",
+            "entropy": 2.0
+          },
+          {
+            "word": "VENUS",
+            "entropy": 2.0
+          },
+          {
+            "word": "DENIS",
+            "entropy": 1.5
+          },
+          {
+            "word": "NEXUS",
+            "entropy": 1.5
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "guess": "GENUS",
+        "result": [
+          {
+            "letter": "G",
+            "status": "absent"
+          },
+          {
+            "letter": "E",
+            "status": "correct"
+          },
+          {
+            "letter": "N",
+            "status": "present"
+          },
+          {
+            "letter": "U",
+            "status": "correct"
+          },
+          {
+            "letter": "S",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 2.0,
+        "remainingWords": 1,
+        "eliminatedPercentage": 75.0,
+        "topCandidates": [
+          {
+            "word": "NEXUS",
+            "entropy": 0.0
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "guess": "NEXUS",
+        "result": [
+          {
+            "letter": "N",
+            "status": "correct"
+          },
+          {
+            "letter": "E",
+            "status": "correct"
+          },
+          {
+            "letter": "X",
+            "status": "correct"
+          },
+          {
+            "letter": "U",
+            "status": "correct"
+          },
+          {
+            "letter": "S",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 0.0,
+        "remainingWords": 1,
+        "eliminatedPercentage": 0.0,
+        "topCandidates": [
+          {
+            "word": "NEXUS",
+            "entropy": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

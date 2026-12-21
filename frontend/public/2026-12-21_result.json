@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-21",
+  "wordle": {
+    "date": "2026-12-21",
+    "answer": "FLUSH",
+    "totalTurns": 4,
+    "solved": true,
+    "initialPoolSize": 3500,
+    "algorithmName": "Information Entropy",
+    "steps": [
+      {
+        "turn": 1,
+        "guess": "SALET",
+        "result": [
+          {
+            "letter": "S",
+            "status": "present"
+          },
+          {
+            "letter": "A",
+            "status": "absent"
+          },
+          {
+            "letter": "L",
+            "status": "present"
+          },
+          {
+            "letter": "E",
+            "status": "absent"
+          },
+          {
+            "letter": "T",
+            "status": "absent"
+          }
+        ],
+        "entropyBits": 5.89,
+        "remainingWords": 28,
+        "eliminatedPercentage": 99.2,
+        "topCandidates": [
+          {
+            "word": "LOCUS",
+            "entropy": 3.67
+          },
+          {
+            "word": "COILS",
+            "entropy": 3.6
+          },
+          {
+            "word": "LOUIS",
+            "entropy": 3.58
+          },
+          {
+            "word": "LOUSY",
+            "entropy": 3.58
+          },
+          {
+            "word": "LOCOS",
+            "entropy": 3.57
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "guess": "POOCH",
+        "result": [
+          {
+            "letter": "P",
+            "status": "absent"
+          },
+          {
+            "letter": "O",
+            "status": "absent"
+          },
+          {
+            "letter": "O",
+            "status": "absent"
+          },
+          {
+            "letter": "C",
+            "status": "absent"
+          },
+          {
+            "letter": "H",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 3.77,
+        "remainingWords": 2,
+        "eliminatedPercentage": 92.9,
+        "topCandidates": [
+          {
+            "word": "BLUSH",
+            "entropy": 1.0
+          },
+          {
+            "word": "FLUSH",
+            "entropy": 1.0
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "guess": "BLUSH",
+        "result": [
+          {
+            "letter": "B",
+            "status": "absent"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "U",
+            "status": "correct"
+          },
+          {
+            "letter": "S",
+            "status": "correct"
+          },
+          {
+            "letter": "H",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 1.0,
+        "remainingWords": 1,
+        "eliminatedPercentage": 50.0,
+        "topCandidates": [
+          {
+            "word": "FLUSH",
+            "entropy": 0.0
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "guess": "FLUSH",
+        "result": [
+          {
+            "letter": "F",
+            "status": "correct"
+          },
+          {
+            "letter": "L",
+            "status": "correct"
+          },
+          {
+            "letter": "U",
+            "status": "correct"
+          },
+          {
+            "letter": "S",
+            "status": "correct"
+          },
+          {
+            "letter": "H",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 0.0,
+        "remainingWords": 1,
+        "eliminatedPercentage": 0.0,
+        "topCandidates": [
+          {
+            "word": "FLUSH",
+            "entropy": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

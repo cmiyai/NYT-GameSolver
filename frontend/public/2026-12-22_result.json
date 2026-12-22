@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-22",
+  "wordle": {
+    "date": "2026-12-22",
+    "answer": "DOZEN",
+    "totalTurns": 3,
+    "solved": true,
+    "initialPoolSize": 3500,
+    "algorithmName": "Information Entropy",
+    "steps": [
+      {
+        "turn": 1,
+        "guess": "SALET",
+        "result": [
+          {
+            "letter": "S",
+            "status": "absent"
+          },
+          {
+            "letter": "A",
+            "status": "absent"
+          },
+          {
+            "letter": "L",
+            "status": "absent"
+          },
+          {
+            "letter": "E",
+            "status": "correct"
+          },
+          {
+            "letter": "T",
+            "status": "absent"
+          }
+        ],
+        "entropyBits": 5.89,
+        "remainingWords": 155,
+        "eliminatedPercentage": 95.6,
+        "topCandidates": [
+          {
+            "word": "DINER",
+            "entropy": 4.43
+          },
+          {
+            "word": "ENDER",
+            "entropy": 4.16
+          },
+          {
+            "word": "CIDER",
+            "entropy": 4.13
+          },
+          {
+            "word": "RIDER",
+            "entropy": 4.11
+          },
+          {
+            "word": "WIDER",
+            "entropy": 4.11
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "guess": "DROWN",
+        "result": [
+          {
+            "letter": "D",
+            "status": "correct"
+          },
+          {
+            "letter": "R",
+            "status": "absent"
+          },
+          {
+            "letter": "O",
+            "status": "present"
+          },
+          {
+            "letter": "W",
+            "status": "absent"
+          },
+          {
+            "letter": "N",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 4.75,
+        "remainingWords": 1,
+        "eliminatedPercentage": 99.4,
+        "topCandidates": [
+          {
+            "word": "DOZEN",
+            "entropy": 0.0
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "guess": "DOZEN",
+        "result": [
+          {
+            "letter": "D",
+            "status": "correct"
+          },
+          {
+            "letter": "O",
+            "status": "correct"
+          },
+          {
+            "letter": "Z",
+            "status": "correct"
+          },
+          {
+            "letter": "E",
+            "status": "correct"
+          },
+          {
+            "letter": "N",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 0.0,
+        "remainingWords": 1,
+        "eliminatedPercentage": 0.0,
+        "topCandidates": [
+          {
+            "word": "DOZEN",
+            "entropy": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-24",
+  "wordle": {
+    "date": "2026-12-24",
+    "answer": "ABODE",
+    "totalTurns": 4,
+    "solved": true,
+    "initialPoolSize": 3500,
+    "algorithmName": "Information Entropy",
+    "steps": [
+      {
+        "turn": 1,
+        "guess": "SALET",
+        "result": [
+          {
+            "letter": "S",
+            "status": "absent"
+          },
+          {
+            "letter": "A",
+            "status": "present"
+          },
+          {
+            "letter": "L",
+            "status": "absent"
+          },
+          {
+            "letter": "E",
+            "status": "present"
+          },
+          {
+            "letter": "T",
+            "status": "absent"
+          }
+        ],
+        "entropyBits": 5.89,
+        "remainingWords": 98,
+        "eliminatedPercentage": 97.2,
+        "topCandidates": [
+          {
+            "word": "BEARD",
+            "entropy": 4.75
+          },
+          {
+            "word": "HEARD",
+            "entropy": 4.62
+          },
+          {
+            "word": "DRAKE",
+            "entropy": 4.6
+          },
+          {
+            "word": "CRANE",
+            "entropy": 4.56
+          },
+          {
+            "word": "DRAPE",
+            "entropy": 4.53
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "guess": "BRAND",
+        "result": [
+          {
+            "letter": "B",
+            "status": "present"
+          },
+          {
+            "letter": "R",
+            "status": "absent"
+          },
+          {
+            "letter": "A",
+            "status": "present"
+          },
+          {
+            "letter": "N",
+            "status": "absent"
+          },
+          {
+            "letter": "D",
+            "status": "present"
+          }
+        ],
+        "entropyBits": 4.74,
+        "remainingWords": 3,
+        "eliminatedPercentage": 96.9,
+        "topCandidates": [
+          {
+            "word": "ABIDE",
+            "entropy": 1.58
+          },
+          {
+            "word": "ABODE",
+            "entropy": 1.58
+          },
+          {
+            "word": "ADOBE",
+            "entropy": 1.58
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "guess": "ABIDE",
+        "result": [
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "B",
+            "status": "correct"
+          },
+          {
+            "letter": "I",
+            "status": "absent"
+          },
+          {
+            "letter": "D",
+            "status": "correct"
+          },
+          {
+            "letter": "E",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 1.58,
+        "remainingWords": 1,
+        "eliminatedPercentage": 66.7,
+        "topCandidates": [
+          {
+            "word": "ABODE",
+            "entropy": 0.0
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "guess": "ABODE",
+        "result": [
+          {
+            "letter": "A",
+            "status": "correct"
+          },
+          {
+            "letter": "B",
+            "status": "correct"
+          },
+          {
+            "letter": "O",
+            "status": "correct"
+          },
+          {
+            "letter": "D",
+            "status": "correct"
+          },
+          {
+            "letter": "E",
+            "status": "correct"
+          }
+        ],
+        "entropyBits": 0.0,
+        "remainingWords": 1,
+        "eliminatedPercentage": 0.0,
+        "topCandidates": [
+          {
+            "word": "ABODE",
+            "entropy": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}
